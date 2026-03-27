@@ -1,8 +1,11 @@
 from massive import RESTClient
 import pandas as pd
 import os
+from dotenv import  load_dotenv
 
-API_KEY = "x4gUivygTPBxwy9v8uHbFGga3QFYIwxg"
+load_dotenv()
+api_key  = os.getenv("API_KEY")
+API_KEY = api_key
 
 # Define the stocks and their corresponding company names for formatting directories
 stocks_mapping = {
