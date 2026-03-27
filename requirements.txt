@@ -1,0 +1,12 @@
+google-api-python-client
+pandas
+nltk
+textblob
+transformers
+torch
+nrclex
+sentence-transformers
+scikit-learn
+matplotlib
+plotly
+wordcloud

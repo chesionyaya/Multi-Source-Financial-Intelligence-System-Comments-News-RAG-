@@ -1,0 +1,16 @@
+方案一：科技产品舆情与股价关联分析 (The "Tech Sentiment vs. Reality" Monitor)
+这个方向最容易叠加多种数据源和模型，逻辑非常清晰，适合做 Presentation。
+核心思路： 分析某个备受争议的科技产品（如 iPhone 16, Tesla Cybertruck, 或 AI 工具如 ChatGPT）发布前后的舆论变化，并尝试关联现实世界的数据。
+数据源 (API):
+YouTube API: 抓取头部科技博主（如 MKBHD, Linus Tech Tips）相关视频下方的评论。
+Reddit API (PRAW): 抓取 r/technology 或 r/Apple 等板块的讨论帖。
+字典/分析方法 (Dictionaries/ML):
+Sentiment Analysis: 同时使用 VADER (适合社交媒体短文本) 和 TextBlob，对比两者的结果。
+Emotion Detection: 使用 NRCLex 分析评论中的具体情绪（愤怒、期待、恐惧、信任）。
+ML Model (加分项): 使用 Hugging Face 的 BERT 模型（如 nlptown/bert-base-multilingual-uncased-sentiment）做更高级的情感评分，展示你使用了深度学习模型。
+主题建模 (Topic Modeling):
+使用 BERTopic (比 LDA 更现代，效果更好) 来提取评论中的具体痛点（例如：电池续航、价格过高、AI 功能）。
+也可以同时跑一个 LDA，在报告中对比两种算法的效果（体现学术严谨性）。
+外部数据源 (External Source):
+Yahoo Finance API: 获取该公司的股价数据。
+分析点： 视频发布后的负面情绪激增，是否对应了股价的短期波动？
